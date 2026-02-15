@@ -97,17 +97,6 @@ ecommerce-analytics-dashboard/
 
 ---
 
-## 📦 Dashboard File
-
-Due to GitHub file size limitations, the Power BI (.pbix) dashboard file is hosted externally.
-
-🔗 **Download Dashboard File:**  
-https://drive.google.com/drive/folders/1Xz-upLcCZ-LJoGgZh4eEnQhnyuESXSsv?usp=sharing
-
-After downloading, open the file using Power BI Desktop.
-
----
-
 ## ⚠ Assumptions & Limitations
 
 - Revenue metrics are calculated based on completed purchase transactions.
